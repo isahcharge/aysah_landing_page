@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Aysah Cloud Technologies — Cloud. Simplified. Success. Amplified. Scalable cloud solutions for modern businesses." />
+  <meta name="theme-color" content="#0A1020" />
+  <title>Aysah Cloud Technologies — Cloud. Simplified. Success. Amplified.</title>
+
+  <!-- Stylesheets (load order matters) -->
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/utilities.css" />
+  <link rel="stylesheet" href="css/nav.css" />
+  <link rel="stylesheet" href="css/hero.css" />
+  <link rel="stylesheet" href="css/sections.css" />
+</head>
+<body>
+
+  <!-- ════════════════════════════════════════
+       NAVIGATION
+  ════════════════════════════════════════ -->
+  <header id="nav" class="nav" role="banner">
+    <div class="nav__inner">
+
+      <!-- Logo -->
+      <a href="#home" class="nav__logo" aria-label="Aysah Cloud Technologies — Home">
+        <div class="nav__logo-icon">
+          <!-- Inline SVG brand mark -->
+          <svg viewBox="0 0 42 42" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect width="42" height="42" rx="10" fill="#0D1B2A"/>
+            <!-- Cloud shape -->
+            <path d="M10 26a6 6 0 0 1 0-12 6.5 6.5 0 0 1 12.4-2.5A5.5 5.5 0 1 1 32 26H10Z"
+                  fill="none" stroke="url(#brandGrad)" stroke-width="1.6"/>
+            <!-- A letterform -->
+            <path d="M16 26 L21 14 L26 26" stroke="url(#brandGrad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+            <path d="M17.5 22h7" stroke="url(#brandGrad)" stroke-width="1.5" stroke-linecap="round"/>
+            <!-- Pixel dots -->
+            <circle cx="31" cy="13" r="1" fill="#0EA5E9" opacity="0.8"/>
+            <circle cx="33.5" cy="11" r="0.7" fill="#14B8A6" opacity="0.6"/>
+            <circle cx="33.5" cy="15" r="0.7" fill="#0EA5E9" opacity="0.5"/>
+            <defs>
+              <linearGradient id="brandGrad" x1="0" y1="0" x2="42" y2="42" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#0EA5E9"/>
+                <stop offset="100%" stop-color="#14B8A6"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <div class="nav__logo-text">
+          <span class="nav__logo-name">AYSAH</span>
+          <span class="nav__logo-tagline">Cloud Technologies</span>
+        </div>
+      </a>
+
+      <!-- Desktop Links -->
+      <nav class="nav__links" aria-label="Primary navigation">
+        <a href="#services" class="nav__link">Services</a>
+        <a href="#why"      class="nav__link">Why Us</a>
+        <a href="#process"  class="nav__link">Process</a>
+        <a href="#testimonials" class="nav__link">Clients</a>
+        <a href="#contact"  class="nav__link">Contact</a>
+      </nav>
+
+      <!-- Desktop CTA -->
+      <div class="nav__cta">
+        <a href="#contact" class="btn btn--outline">Get in Touch</a>
+        <a href="#contact" class="btn btn--primary">Get Started</a>
+      </div>
+
+      <!-- Mobile toggle -->
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mobileMenu">
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile menu -->
+  <div id="mobileMenu" class="nav__mobile" role="dialog" aria-label="Mobile navigation">
+    <nav class="nav__mobile-links" aria-label="Mobile navigation links">
+      <a href="#services"      class="nav__mobile-link">Services</a>
+      <a href="#why"           class="nav__mobile-link">Why Us</a>
+      <a href="#process"       class="nav__mobile-link">Process</a>
+      <a href="#testimonials"  class="nav__mobile-link">Clients</a>
+      <a href="#contact"       class="nav__mobile-link">Contact</a>
+    </nav>
+    <a href="#contact" class="btn btn--primary btn--lg">Get Started Today</a>
+  </div>
+
+
+  <main id="main-content">
+
+    <!-- ════════════════════════════════════════
+         HERO
+    ════════════════════════════════════════ -->
+    <section id="home" class="hero" aria-labelledby="heroHeading">
+      <div class="hero__grid-bg" aria-hidden="true"></div>
+      <div class="hero__glow hero__glow--1" aria-hidden="true"></div>
+      <div class="hero__glow hero__glow--2" aria-hidden="true"></div>
+      <div class="hero__glow hero__glow--3" aria-hidden="true"></div>
+
+      <div class="hero__inner">
+
+        <!-- Content -->
+        <div class="hero__content">
+          <div class="hero__eyebrow">
+            <span class="glow-dot" aria-hidden="true"></span>
+            Cloud. Simplified. Success. Amplified.
+          </div>
+
+          <h1 class="hero__title" id="heroHeading">
+            <span class="hero__title-line">Build</span>
+            <span class="hero__title-line text-gradient" id="heroTypewriter">Scalable</span>
+            <span class="hero__title-line">Cloud Solutions</span>
+          </h1>
+
+          <p class="hero__desc">
+            We engineer high-performance, enterprise-grade cloud platforms—websites, APIs, fintech solutions, and digital infrastructure—that power your business for the future.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#services" class="btn btn--primary btn--lg">
+              Explore Services
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+            </a>
+            <a href="#contact" class="btn btn--outline btn--lg">Schedule a Call</a>
+          </div>
+
+          <div class="hero__stats" role="list">
+            <div class="hero__stat" role="listitem">
+              <div class="hero__stat-value" data-count="150" data-suffix="+">0+</div>
+              <div class="hero__stat-label">Projects Delivered</div>
+            </div>
+            <div class="hero__stat" role="listitem">
+              <div class="hero__stat-value" data-count="99.9" data-suffix="%" data-decimals="1">0%</div>
+              <div class="hero__stat-label">Uptime SLA</div>
+            </div>
+            <div class="hero__stat" role="listitem">
+              <div class="hero__stat-value" data-count="5" data-suffix="+ yrs">0</div>
+              <div class="hero__stat-label">Industry Experience</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Visual card -->
+        <div class="hero__visual" aria-hidden="true">
+          <div class="hero__card-stack">
+
+            <!-- Floating badge top -->
+            <div class="hero__float-badge hero__float-badge--1">
+              <span class="hero__float-badge-icon">⚡</span>
+              <div>
+                <div class="hero__float-badge-text">Deployment Ready</div>
+                <div class="hero__float-badge-sub">CI/CD Pipeline Active</div>
+              </div>
+            </div>
+
+            <!-- Dashboard card -->
+            <div class="hero__dashboard">
+              <div class="hero__dash-header">
+                <span class="hero__dash-dot hero__dash-dot--red"></span>
+                <span class="hero__dash-dot hero__dash-dot--amber"></span>
+                <span class="hero__dash-dot hero__dash-dot--green"></span>
+                <span class="hero__dash-title">Aysah Dashboard — v2.0</span>
+              </div>
+
+              <div class="hero__dash-metrics">
+                <div class="hero__metric">
+                  <div class="hero__metric-label">Active Users</div>
+                  <div class="hero__metric-value hero__metric-value--sky" data-count="12400" data-suffix="">0</div>
+                  <div class="hero__metric-change">↑ 18.3% this month</div>
+                </div>
+                <div class="hero__metric">
+                  <div class="hero__metric-label">Transactions</div>
+                  <div class="hero__metric-value hero__metric-value--teal" data-count="8900" data-suffix="">0</div>
+                  <div class="hero__metric-change">↑ 12.1% this month</div>
+                </div>
+                <div class="hero__metric">
+                  <div class="hero__metric-label">Revenue (₦M)</div>
+                  <div class="hero__metric-value" data-count="4.2" data-suffix="M" data-decimals="1">0</div>
+                  <div class="hero__metric-change">↑ 9.7% this month</div>
+                </div>
+                <div class="hero__metric">
+                  <div class="hero__metric-label">Response Time</div>
+                  <div class="hero__metric-value hero__metric-value--teal">48ms</div>
+                  <div class="hero__metric-change">↓ 5ms faster</div>
+                </div>
+              </div>
+
+              <div class="hero__bar-chart">
+                <div class="hero__bar-chart-title">Weekly Traffic</div>
+                <div class="hero__bars" role="img" aria-label="Bar chart showing weekly traffic increase">
+                  <div class="hero__bar" style="height:0%"></div>
+                  <div class="hero__bar" style="height:0%"></div>
+                  <div class="hero__bar" style="height:0%"></div>
+                  <div class="hero__bar" style="height:0%"></div>
+                  <div class="hero__bar" style="height:0%"></div>
+                  <div class="hero__bar" style="height:0%"></div>
+                  <div class="hero__bar" style="height:0%"></div>
+                  <div class="hero__bar" style="height:0%"></div>
+                </div>
+              </div>
+
+              <div class="hero__dash-uptime">
+                <span class="hero__uptime-label">System Status</span>
+                <span class="hero__uptime-value">
+                  <span class="glow-dot"></span> All Systems Operational
+                </span>
+              </div>
+            </div>
+
+            <!-- Floating badge bottom -->
+            <div class="hero__float-badge hero__float-badge--2">
+              <span class="hero__float-badge-icon">🔒</span>
+              <div>
+                <div class="hero__float-badge-text">SSL Secured</div>
+                <div class="hero__float-badge-sub">256-bit Encryption</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Scroll cue -->
+      <div class="hero__scroll" aria-hidden="true">
+        <div class="hero__scroll-line"></div>
+        <span>Scroll</span>
+      </div>
+    </section>
+
+
+    <!-- ════════════════════════════════════════
+         TRUSTED BY
+    ════════════════════════════════════════ -->
+    <div class="trusted">
+      <div class="container">
+        <p class="trusted__label">Trusted by forward-thinking businesses</p>
+        <div class="trusted__logos" aria-label="Client logos">
+          <span class="trusted__logo-item">Paystack</span>
+          <span class="trusted__logo-item">Flutterwave</span>
+          <span class="trusted__logo-item">Interswitch</span>
+          <span class="trusted__logo-item">Kuda Bank</span>
+          <span class="trusted__logo-item">PiggyVest</span>
+          <span class="trusted__logo-item">Carbon</span>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- ════════════════════════════════════════
+         SERVICES
+    ════════════════════════════════════════ -->
+    <section id="services" class="section" aria-labelledby="servicesHeading">
+      <div class="container">
+
+        <header class="services__header">
+          <span class="section-label reveal">What We Build</span>
+          <h2 class="section-title reveal reveal-delay-1" id="servicesHeading">
+            End-to-End Digital <span class="text-gradient">Engineering Services</span>
+          </h2>
+          <p class="section-subtitle reveal reveal-delay-2">
+            From concept to deployment, we architect robust digital products engineered for scale, security, and sustained growth.
+          </p>
+        </header>
+
+        <div class="grid-3">
+
+          <!-- Service 1 -->
+          <article class="card service-card reveal reveal-delay-1">
+            <span class="service-card__number" aria-hidden="true">01</span>
+            <div class="service-card__icon">
+              <div class="icon-box icon-box--sky">🌐</div>
+            </div>
+            <h3 class="service-card__title">Scalable Web Development</h3>
+            <p class="service-card__desc">
+              We design and build lightning-fast, SEO-optimised websites and web applications—from corporate portals to full e-commerce ecosystems—engineered to grow with your business.
+            </p>
+            <ul class="service-card__features" aria-label="Features">
+              <li class="service-card__feature"><span class="service-card__feature-dot" aria-hidden="true"></span>Responsive & mobile-first design</li>
+              <li class="service-card__feature"><span class="service-card__feature-dot" aria-hidden="true"></span>React, Next.js & Laravel backends</li>
+              <li class="service-card__feature"><span class="service-card__feature-dot" aria-hidden="true"></span>Performance-optimised architecture</li>
+            </ul>
+            <a href="#contact" class="service-card__link">
+              Start a project
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+            </a>
+          </article>
+
+          <!-- Service 2 -->
+          <article class="card service-card reveal reveal-delay-2">
+            <span class="service-card__number" aria-hidden="true">02</span>
+            <div class="service-card__icon">
+              <div class="icon-box icon-box--teal">💳</div>
+            </div>
+            <h3 class="service-card__title">Fintech & Payment Solutions</h3>
+            <p class="service-card__desc">
+              Bespoke financial technology platforms—digital wallets, payment gateways, airtime & data top-up APIs, bill payment systems—built for the Nigerian and broader African market.
+            </p>
+            <ul class="service-card__features" aria-label="Features">
+              <li class="service-card__feature"><span class="service-card__feature-dot" aria-hidden="true"></span>Paystack & Flutterwave integration</li>
+              <li class="service-card__feature"><span class="service-card__feature-dot" aria-hidden="true"></span>Reseller & agent portal systems</li>
+              <li class="service-card__feature"><span class="service-card__feature-dot" aria-hidden="true"></span>PCI-compliant transaction flows</li>
+            </ul>
+            <a href="#contact" class="service-card__link">
+              Build your platform
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+            </a>
+          </article>
+
+          <!-- Service 3 -->
+          <article class="card service-card reveal reveal-delay-3">
+            <span class="service-card__number" aria-hidden="true">03</span>
+            <div class="service-card__icon">
+              <div class="icon-box icon-box--indigo">☁️</div>
+            </div>
+            <h3 class="service-card__title">Cloud Infrastructure & DevOps</h3>
+            <p class="service-card__desc">
+              Cloud-native architecture, CI/CD pipelines, containerisation, and infrastructure-as-code—ensuring your systems are always available, auto-scaling, and cost-efficient.
+            </p>
+            <ul class="service-card__features" aria-label="Features">
+              <li class="service-card__feature"><span class="service-card__feature-dot" aria-hidden="true"></span>AWS, GCP & Azure deployments</li>
+              <li class="service-card__feature"><span class="service-card__feature-dot" aria-hidden="true"></span>Docker, Kubernetes orchestration</li>
+              <li class="service-card__feature"><span class="service-card__feature-dot" aria-hidden="true"></span>99.9% uptime SLA guaranteed</li>
+            </ul>
+            <a href="#contact" class="service-card__link">
+              Migrate to cloud
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+            </a>
+          </article>
+
+          <!-- Service 4 -->
+          <article class="card service-card reveal reveal-delay-1">
+            <span class="service-card__number" aria-hidden="true">04</span>
+            <div class="service-card__icon">
+              <div class="icon-box icon-box--sky">📱</div>
+            </div>
+            <h3 class="service-card__title">Mobile App Development</h3>
+            <p class="service-card__desc">
+              Cross-platform iOS and Android applications built with React Native—delivering native-grade performance, elegant UX, and deep API integrations for your users.
+            </p>
+            <ul class="service-card__features" aria-label="Features">
+              <li class="service-card__feature"><span class="service-card__feature-dot" aria-hidden="true"></span>React Native cross-platform</li>
+              <li class="service-card__feature"><span class="service-card__feature-dot" aria-hidden="true"></span>Offline-first architecture</li>
+              <li class="service-card__feature"><span class="service-card__feature-dot" aria-hidden="true"></span>Push notifications & analytics</li>
+            </ul>
+            <a href="#contact" class="service-card__link">
+              Build your app
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+            </a>
+          </article>
+
+          <!-- Service 5 -->
+          <article class="card service-card reveal reveal-delay-2">
+            <span class="service-card__number" aria-hidden="true">05</span>
+            <div class="service-card__icon">
+              <div class="icon-box icon-box--teal">🗄️</div>
+            </div>
+            <h3 class="service-card__title">API & Backend Engineering</h3>
+            <p class="service-card__desc">
+              RESTful and GraphQL APIs, microservices architecture, and database design that serve as the robust backbone of your digital ecosystem—built for high throughput and low latency.
+            </p>
+            <ul class="service-card__features" aria-label="Features">
+              <li class="service-card__feature"><span class="service-card__feature-dot" aria-hidden="true"></span>Node.js & Laravel REST APIs</li>
+              <li class="service-card__feature"><span class="service-card__feature-dot" aria-hidden="true"></span>MySQL, PostgreSQL, MongoDB</li>
+              <li class="service-card__feature"><span class="service-card__feature-dot" aria-hidden="true"></span>Third-party API integrations</li>
+            </ul>
+            <a href="#contact" class="service-card__link">
+              Architect your backend
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+            </a>
+          </article>
+
+          <!-- Service 6 -->
+          <article class="card service-card reveal reveal-delay-3">
+            <span class="service-card__number" aria-hidden="true">06</span>
+            <div class="service-card__icon">
+              <div class="icon-box icon-box--indigo">🔒</div>
+            </div>
+            <h3 class="service-card__title">Cybersecurity & Compliance</h3>
+            <p class="service-card__desc">
+              Enterprise-grade security audits, SSL/TLS hardening, penetration testing, GDPR/NDPR compliance reviews, and ongoing vulnerability monitoring to protect your digital assets.
+            </p>
+            <ul class="service-card__features" aria-label="Features">
+              <li class="service-card__feature"><span class="service-card__feature-dot" aria-hidden="true"></span>Security architecture review</li>
+              <li class="service-card__feature"><span class="service-card__feature-dot" aria-hidden="true"></span>NDPR & GDPR compliance</li>
+              <li class="service-card__feature"><span class="service-card__feature-dot" aria-hidden="true"></span>24/7 threat monitoring</li>
+            </ul>
+            <a href="#contact" class="service-card__link">
+              Secure your systems
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+            </a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ════════════════════════════════════════
+         WHY CHOOSE US
+    ════════════════════════════════════════ -->
+    <section id="why" class="section section--alt" aria-labelledby="whyHeading">
+      <div class="container">
+        <div class="why__inner">
+
+          <div class="why__content reveal">
+            <span class="section-label">Why Aysah Cloud</span>
+            <h2 class="section-title" id="whyHeading">
+              Engineering Excellence <span class="text-gradient">At Every Layer</span>
+            </h2>
+            <p class="text-muted" style="line-height:1.8;font-size:var(--size-base);">
+              We do not merely deliver code—we architect strategic digital assets that compound value over time. Every system we build is designed to scale, adapt, and outperform.
+            </p>
+
+            <div class="why__points">
+              <div class="why__point">
+                <div class="icon-box icon-box--sky">🏗️</div>
+                <div class="why__point-body">
+                  <h3 class="why__point-title">Architecture-First Approach</h3>
+                  <p class="why__point-desc">We design for tomorrow, not just today—scalable, modular systems that evolve with your business requirements without costly rewrites.</p>
+                </div>
+              </div>
+              <div class="why__point">
+                <div class="icon-box icon-box--teal">🇳🇬</div>
+                <div class="why__point-body">
+                  <h3 class="why__point-title">Deep Market Understanding</h3>
+                  <p class="why__point-desc">Born and operating in Nigeria, we understand local infrastructure, payment processors, regulatory environments, and user behaviours intimately.</p>
+                </div>
+              </div>
+              <div class="why__point">
+                <div class="icon-box icon-box--indigo">🔄</div>
+                <div class="why__point-body">
+                  <h3 class="why__point-title">Agile Delivery with Transparency</h3>
+                  <p class="why__point-desc">Regular sprint reviews, real-time progress dashboards, and clear communication keep you informed and in control throughout the entire engagement.</p>
+                </div>
+              </div>
+              <div class="why__point">
+                <div class="icon-box icon-box--sky">🛡️</div>
+                <div class="why__point-body">
+                  <h3 class="why__point-title">Post-Launch Support & SLA</h3>
+                  <p class="why__point-desc">We stand behind every product with dedicated maintenance contracts, guaranteed SLAs, and a team ready to respond around the clock.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Stats panel -->
+          <div class="why__stats-panel reveal reveal-delay-2">
+            <div class="why__stat-card">
+              <div class="why__stat-number text-gradient" data-count="150" data-suffix="+">0+</div>
+              <div class="why__stat-desc">Projects Successfully Delivered</div>
+            </div>
+            <div class="why__stat-card">
+              <div class="why__stat-number text-gradient--indigo" data-count="98" data-suffix="%">0%</div>
+              <div class="why__stat-desc">Client Satisfaction Rate</div>
+            </div>
+            <div class="why__stat-card">
+              <div class="why__stat-number text-gradient" data-count="50" data-suffix="+">0+</div>
+              <div class="why__stat-desc">Enterprise Clients Served</div>
+            </div>
+            <div class="why__stat-card">
+              <div class="why__stat-number text-gradient--indigo" data-count="5" data-suffix="+">0+</div>
+              <div class="why__stat-desc">Years of Industry Expertise</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ════════════════════════════════════════
+         PROCESS
+    ════════════════════════════════════════ -->
+    <section id="process" class="section" aria-labelledby="processHeading">
+      <div class="container">
+
+        <header class="process__header">
+          <span class="section-label reveal">How We Work</span>
+          <h2 class="section-title reveal reveal-delay-1" id="processHeading">
+            A Proven <span class="text-gradient">Four-Step Process</span>
+          </h2>
+          <p class="section-subtitle reveal reveal-delay-2">
+            Structured, transparent, and results-driven—our methodology transforms your vision into a high-performing digital reality.
+          </p>
+        </header>
+
+        <div class="process__steps">
+          <div class="process__step reveal reveal-delay-1">
+            <div class="process__step-num process__step-num--1" aria-label="Step 1">1</div>
+            <h3 class="process__step-title">Discovery & Strategy</h3>
+            <p class="process__step-desc">Deep-dive workshops to understand your business objectives, competitive landscape, and technical constraints—forming the strategic blueprint.</p>
+          </div>
+          <div class="process__step reveal reveal-delay-2">
+            <div class="process__step-num process__step-num--2" aria-label="Step 2">2</div>
+            <h3 class="process__step-title">Design & Architecture</h3>
+            <p class="process__step-desc">UI/UX prototyping, system architecture diagrams, and technical specifications reviewed and approved before a single line of code is written.</p>
+          </div>
+          <div class="process__step reveal reveal-delay-3">
+            <div class="process__step-num process__step-num--3" aria-label="Step 3">3</div>
+            <h3 class="process__step-title">Build & Test</h3>
+            <p class="process__step-desc">Agile development sprints with automated testing, code reviews, and continuous integration—delivering quality-assured increments on schedule.</p>
+          </div>
+          <div class="process__step reveal reveal-delay-4">
+            <div class="process__step-num process__step-num--4" aria-label="Step 4">4</div>
+            <h3 class="process__step-title">Deploy & Scale</h3>
+            <p class="process__step-desc">Zero-downtime deployments, performance monitoring, and ongoing optimisation—ensuring your platform grows seamlessly with demand.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ════════════════════════════════════════
+         TESTIMONIALS
+    ════════════════════════════════════════ -->
+    <section id="testimonials" class="section section--alt" aria-labelledby="testimonialsHeading">
+      <div class="container">
+
+        <header class="testimonials__header">
+          <span class="section-label reveal">Client Success Stories</span>
+          <h2 class="section-title reveal reveal-delay-1" id="testimonialsHeading">
+            Trusted by Leaders <span class="text-gradient">Across Industries</span>
+          </h2>
+        </header>
+
+        <div class="testimonials__grid">
+
+          <article class="card reveal reveal-delay-1">
+            <div class="testimonial-card__stars" aria-label="5 stars">★★★★★</div>
+            <blockquote class="testimonial-card__quote">
+              Aysah Cloud delivered our payment platform three weeks ahead of schedule. The architecture they designed has scaled flawlessly through a 10× growth in transaction volume.
+            </blockquote>
+            <footer class="testimonial-card__author">
+              <div class="testimonial-card__avatar" style="background:linear-gradient(135deg,#0EA5E9,#14B8A6);" aria-hidden="true">AO</div>
+              <div>
+                <div class="testimonial-card__name">Adebayo Okafor</div>
+                <div class="testimonial-card__role">CTO, FinVault Nigeria</div>
+              </div>
+            </footer>
+          </article>
+
+          <article class="card reveal reveal-delay-2">
+            <div class="testimonial-card__stars" aria-label="5 stars">★★★★★</div>
+            <blockquote class="testimonial-card__quote">
+              Our e-commerce platform went from concept to 50,000 monthly users in under four months. The team's technical depth and attention to detail are unmatched in the Nigerian market.
+            </blockquote>
+            <footer class="testimonial-card__author">
+              <div class="testimonial-card__avatar" style="background:linear-gradient(135deg,#6366F1,#0EA5E9);" aria-hidden="true">NK</div>
+              <div>
+                <div class="testimonial-card__name">Ngozi Kamara</div>
+                <div class="testimonial-card__role">Founder, ShopAbuja</div>
+              </div>
+            </footer>
+          </article>
+
+          <article class="card reveal reveal-delay-3">
+            <div class="testimonial-card__stars" aria-label="5 stars">★★★★★</div>
+            <blockquote class="testimonial-card__quote">
+              The cloud migration Aysah executed reduced our infrastructure costs by 40% while improving page-load times by 60%. Exceptional ROI and a genuinely professional engagement.
+            </blockquote>
+            <footer class="testimonial-card__author">
+              <div class="testimonial-card__avatar" style="background:linear-gradient(135deg,#14B8A6,#6366F1);" aria-hidden="true">EM</div>
+              <div>
+                <div class="testimonial-card__name">Emmanuel Musa</div>
+                <div class="testimonial-card__role">IT Director, LogiFlow Ltd</div>
+              </div>
+            </footer>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ════════════════════════════════════════
+         CTA BANNER
+    ════════════════════════════════════════ -->
+    <section class="cta-section" aria-labelledby="ctaHeading">
+      <div class="cta-section__bg" aria-hidden="true"></div>
+      <div class="cta-section__border" aria-hidden="true"></div>
+      <div class="cta-section__inner reveal">
+        <span class="section-label" style="justify-content:center;">Ready to Build?</span>
+        <h2 class="cta-section__title" id="ctaHeading">
+          Transform Your Vision Into a <span class="text-gradient">Scalable Reality</span>
+        </h2>
+        <p class="cta-section__sub">
+          Schedule a complimentary 30-minute discovery call with our senior engineers and let us map out the optimal technical strategy for your business.
+        </p>
+        <div class="cta-section__actions">
+          <a href="#contact" class="btn btn--primary btn--lg">Book a Free Consultation</a>
+          <a href="tel:+2340000000000" class="btn btn--outline btn--lg">📞 Call Us Directly</a>
+        </div>
+        <p class="cta-section__note">No commitment required. Project quotes provided within 48 hours.</p>
+      </div>
+    </section>
+
+
+    <!-- ════════════════════════════════════════
+         CONTACT
+    ════════════════════════════════════════ -->
+    <section id="contact" class="section" aria-labelledby="contactHeading">
+      <div class="container">
+
+        <div class="contact__inner">
+
+          <!-- Info -->
+          <div class="reveal">
+            <span class="section-label">Get In Touch</span>
+            <h2 class="contact__info-title" id="contactHeading">
+              Let's Build Something <span class="text-gradient">Extraordinary</span>
+            </h2>
+            <p class="contact__info-desc">
+              Whether you are launching a startup, scaling an enterprise system, or modernising legacy infrastructure—our team is ready to engineer the solution you need.
+            </p>
+
+            <div class="contact__details">
+              <div class="contact__detail">
+                <div class="contact__detail-icon" aria-hidden="true">📧</div>
+                <span>hello@aysahcloud.com</span>
+              </div>
+              <div class="contact__detail">
+                <div class="contact__detail-icon" aria-hidden="true">📞</div>
+                <span>+234 800 000 0000</span>
+              </div>
+              <div class="contact__detail">
+                <div class="contact__detail-icon" aria-hidden="true">📍</div>
+                <span>Lagos, Nigeria · Remote Worldwide</span>
+              </div>
+              <div class="contact__detail">
+                <div class="contact__detail-icon" aria-hidden="true">🕐</div>
+                <span>Mon–Fri, 8:00 AM – 6:00 PM WAT</span>
+              </div>
+            </div>
+
+            <div class="divider"></div>
+
+            <div style="display:flex;gap:var(--space-3);">
+              <span class="badge badge--sky">Web Development</span>
+              <span class="badge badge--teal">Fintech</span>
+              <span class="badge badge--indigo">Cloud & DevOps</span>
+            </div>
+          </div>
+
+          <!-- Form -->
+          <div class="reveal reveal-delay-2">
+            <form id="contactForm" class="contact__form" novalidate aria-label="Contact form">
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="firstName">First Name <span aria-hidden="true">*</span></label>
+                  <input class="form-input" type="text" id="firstName" name="firstName" placeholder="Adebayo" required autocomplete="given-name" />
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="lastName">Last Name <span aria-hidden="true">*</span></label>
+                  <input class="form-input" type="text" id="lastName" name="lastName" placeholder="Okafor" required autocomplete="family-name" />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="email">Email Address <span aria-hidden="true">*</span></label>
+                <input class="form-input" type="email" id="email" name="email" placeholder="you@company.com" required autocomplete="email" />
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="company">Company / Organisation</label>
+                <input class="form-input" type="text" id="company" name="company" placeholder="Acme Corp Ltd" autocomplete="organization" />
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="service">Service of Interest</label>
+                <select class="form-select" id="service" name="service">
+                  <option value="">Select a service…</option>
+                  <option value="web">Scalable Web Development</option>
+                  <option value="fintech">Fintech & Payment Solutions</option>
+                  <option value="cloud">Cloud Infrastructure & DevOps</option>
+                  <option value="mobile">Mobile App Development</option>
+                  <option value="api">API & Backend Engineering</option>
+                  <option value="security">Cybersecurity & Compliance</option>
+                  <option value="other">Other / Not Sure Yet</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="message">Project Brief <span aria-hidden="true">*</span></label>
+                <textarea class="form-textarea" id="message" name="message" placeholder="Briefly describe your project, goals, and desired timeline…" required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn--primary btn--lg" style="align-self:flex-start;">
+                Send Message
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h12M10 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ════════════════════════════════════════
+       FOOTER
+  ════════════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__main">
+
+        <!-- Brand -->
+        <div>
+          <a href="#home" class="nav__logo" aria-label="Aysah Cloud Technologies">
+            <div class="nav__logo-icon">
+              <svg viewBox="0 0 42 42" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect width="42" height="42" rx="10" fill="#0D1B2A"/>
+                <path d="M10 26a6 6 0 0 1 0-12 6.5 6.5 0 0 1 12.4-2.5A5.5 5.5 0 1 1 32 26H10Z" fill="none" stroke="url(#footerGrad)" stroke-width="1.6"/>
+                <path d="M16 26 L21 14 L26 26" stroke="url(#footerGrad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+                <path d="M17.5 22h7" stroke="url(#footerGrad)" stroke-width="1.5" stroke-linecap="round"/>
+                <circle cx="31" cy="13" r="1" fill="#0EA5E9" opacity="0.8"/>
+                <circle cx="33.5" cy="11" r="0.7" fill="#14B8A6" opacity="0.6"/>
+                <defs>
+                  <linearGradient id="footerGrad" x1="0" y1="0" x2="42" y2="42" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#0EA5E9"/>
+                    <stop offset="100%" stop-color="#14B8A6"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+            <div class="nav__logo-text">
+              <span class="nav__logo-name">AYSAH</span>
+              <span class="nav__logo-tagline">Cloud Technologies</span>
+            </div>
+          </a>
+          <p class="footer__brand-desc">
+            Engineering scalable, secure, and high-performance digital solutions for businesses across Africa and beyond. Cloud. Simplified. Success. Amplified.
+          </p>
+          <div class="footer__socials" aria-label="Social media links">
+            <span class="footer__social footer__social--disabled" aria-label="Twitter / X">𝕏</span>
+            <span class="footer__social footer__social--disabled" aria-label="LinkedIn">in</span>
+            <span class="footer__social footer__social--disabled" aria-label="GitHub">⌨</span>
+            <span class="footer__social footer__social--disabled" aria-label="Facebook">f</span>
+          </div>
+        </div>
+
+        <!-- Services -->
+        <nav aria-label="Services links">
+          <h3 class="footer__col-title">Services</h3>
+          <ul class="footer__links">
+            <li><a href="#services" class="footer__link">Web Development</a></li>
+            <li><a href="#services" class="footer__link">Fintech Solutions</a></li>
+            <li><a href="#services" class="footer__link">Cloud & DevOps</a></li>
+            <li><a href="#services" class="footer__link">Mobile Apps</a></li>
+            <li><a href="#services" class="footer__link">API Engineering</a></li>
+            <li><a href="#services" class="footer__link">Cybersecurity</a></li>
+          </ul>
+        </nav>
+
+        <!-- Company -->
+        <nav aria-label="Company links">
+          <h3 class="footer__col-title">Company</h3>
+          <ul class="footer__links">
+            <li><a href="#why" class="footer__link">About Us</a></li>
+            <li><a href="#process" class="footer__link">Our Process</a></li>
+            <li><a href="#testimonials" class="footer__link">Case Studies</a></li>
+            <li><a href="#contact" class="footer__link">Careers</a></li>
+            <li><a href="#contact" class="footer__link">Blog</a></li>
+          </ul>
+        </nav>
+
+        <!-- Legal -->
+        <nav aria-label="Legal links">
+          <h3 class="footer__col-title">Legal</h3>
+          <ul class="footer__links">
+            <li><span class="footer__link footer__link--disabled">Privacy Policy</span></li>
+            <li><span class="footer__link footer__link--disabled">Terms of Service</span></li>
+            <li><span class="footer__link footer__link--disabled">SLA Agreement</span></li>
+            <li><span class="footer__link footer__link--disabled">Cookie Policy</span></li>
+          </ul>
+        </nav>
+
+      </div>
+
+      <!-- Bottom bar -->
+      <div class="footer__bottom">
+        <p class="footer__copy">
+          &copy; <span id="footerYear"></span> Aysah Cloud Technologies Ltd. All rights reserved.
+        </p>
+        <span class="footer__tagline text-gradient">Cloud. Simplified. Success. Amplified.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts — module type handles ES6 imports -->
+  <script type="module" src="js/main.js"></script>
+
+  <!-- Inline: footer year (non-module, runs immediately) -->
+  <script>
+    document.getElementById('footerYear').textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,98 @@
+/* =============================================
+   AYSAH CLOUD TECHNOLOGIES — DESIGN TOKENS
+   Brand-faithful color system & typography
+   ============================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=League+Spartan:wght@400;500;600;700;800;900&display=swap');
+
+:root {
+  /* ── Brand Colors ── */
+  --clr-void:        #0A1020;
+  --clr-deep:        #0D1B2A;
+  --clr-sky:         #0EA5E9;
+  --clr-teal:        #14B8A6;
+  --clr-indigo:      #6366F1;
+  --clr-mist:        #E5E7EB;
+  --clr-white:       #FFFFFF;
+
+  /* ── Semantic Tokens ── */
+  --bg-primary:      var(--clr-void);
+  --bg-surface:      var(--clr-deep);
+  --bg-card:         #0F1E30;
+  --bg-card-hover:   #132438;
+
+  --accent-primary:  var(--clr-sky);
+  --accent-secondary:var(--clr-teal);
+  --accent-tertiary: var(--clr-indigo);
+
+  --text-primary:    var(--clr-white);
+  --text-secondary:  #94A3B8;
+  --text-muted:      #64748B;
+  --text-accent:     var(--clr-sky);
+
+  --border-subtle:   rgba(14, 165, 233, 0.15);
+  --border-glow:     rgba(14, 165, 233, 0.4);
+
+  /* ── Gradients ── */
+  --grad-brand:      linear-gradient(135deg, var(--clr-sky), var(--clr-teal));
+  --grad-hero:       linear-gradient(160deg, #0A1020 0%, #0D2040 50%, #0A1020 100%);
+  --grad-card:       linear-gradient(145deg, rgba(14,165,233,0.08), rgba(20,184,166,0.04));
+  --grad-text:       linear-gradient(135deg, #0EA5E9, #14B8A6);
+  --grad-indigo:     linear-gradient(135deg, var(--clr-sky), var(--clr-indigo));
+
+  /* ── Shadows ── */
+  --shadow-card:     0 4px 32px rgba(14, 165, 233, 0.08);
+  --shadow-card-hover: 0 8px 48px rgba(14, 165, 233, 0.2);
+  --shadow-glow:     0 0 40px rgba(14, 165, 233, 0.25);
+  --shadow-btn:      0 4px 20px rgba(14, 165, 233, 0.35);
+
+  /* ── Typography ── */
+  --font-display:    'League Spartan', sans-serif;
+  --font-body:       'Poppins', sans-serif;
+
+  --size-xs:   0.75rem;
+  --size-sm:   0.875rem;
+  --size-base: 1rem;
+  --size-lg:   1.125rem;
+  --size-xl:   1.25rem;
+  --size-2xl:  1.5rem;
+  --size-3xl:  1.875rem;
+  --size-4xl:  2.25rem;
+  --size-5xl:  3rem;
+  --size-6xl:  3.75rem;
+  --size-7xl:  4.5rem;
+
+  /* ── Spacing ── */
+  --space-1:  0.25rem;
+  --space-2:  0.5rem;
+  --space-3:  0.75rem;
+  --space-4:  1rem;
+  --space-5:  1.25rem;
+  --space-6:  1.5rem;
+  --space-8:  2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+  --space-32: 8rem;
+
+  /* ── Radius ── */
+  --radius-sm:  0.375rem;
+  --radius-md:  0.75rem;
+  --radius-lg:  1rem;
+  --radius-xl:  1.5rem;
+  --radius-2xl: 2rem;
+  --radius-full: 9999px;
+
+  /* ── Transitions ── */
+  --transition-fast:   0.15s ease;
+  --transition-base:   0.3s ease;
+  --transition-slow:   0.5s ease;
+  --transition-spring: 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* ── Layout ── */
+  --container-max: 1200px;
+  --nav-height:    80px;
+  --section-pad:   var(--space-24);
+}
